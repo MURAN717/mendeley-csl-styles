@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="en-US">
   <info>
-    <title>煤炭科学技术 (Coal Science and Technology) - Mendeley</title>
-    <id>http://www.zotero.org/styles/coal-science-and-technology-mendeley-custom</id>
+    <title>煤炭科学技术 (Coal Science and Technology) - Mendeley v2</title>
+    <id>http://www.zotero.org/styles/coal-science-and-technology-mendeley-custom-v2</id>
     <category citation-format="numeric"/>
-    <updated>2026-12-07T00:00:00+00:00</updated>
+    <updated>2026-12-07T12:42:47+00:00</updated>
   </info>
   <macro name="author">
     <names variable="author">
-      <name name-as-sort-order="all" sort-separator=" " delimiter="," delimiter-precedes-et-al="always" initialize="false">
+      <name name-as-sort-order="all" sort-separator=" " delimiter=", " delimiter-precedes-et-al="always" initialize="false">
         <name-part name="family" text-case="uppercase"/>
       </name>
       <substitute><names variable="editor"/><text variable="title"/></substitute>
@@ -32,19 +32,19 @@
     <group><text variable="title"/><choose><if type="book"><text variable="edition" prefix="(" suffix=")"/></if></choose><text macro="type" prefix="[" suffix="]"/></group>
   </macro>
   <macro name="publication">
-    <group delimiter=":"><text variable="publisher-place"/><text variable="publisher"/></group>
+    <group delimiter=": "><text variable="publisher-place"/><text variable="publisher"/></group>
   </macro>
   <macro name="details">
     <choose>
       <if type="article-journal article-magazine article-newspaper" match="any">
-        <group delimiter=":"><group delimiter=","><text variable="container-title"/><text macro="year"/><group><text variable="volume"/><text variable="issue" prefix="(" suffix=")"/></group></group><text variable="page"/></group>
+        <group delimiter=": "><group delimiter=", "><text variable="container-title"/><text macro="year"/><group><text variable="volume"/><text variable="issue" prefix="(" suffix=")"/></group></group><text variable="page"/></group>
       </if>
       <else-if type="paper-conference chapter" match="any">
-        <group delimiter="//"><text variable="container-title" suffix="[C]"/><group delimiter=":"><group delimiter=","><text macro="publication"/><text macro="year"/></group><text variable="page"/></group></group>
+        <group delimiter="//"><text variable="container-title" suffix="[C]"/><group delimiter=": "><group delimiter=", "><text macro="publication"/><text macro="year"/></group><text variable="page"/></group></group>
       </else-if>
-      <else-if type="patent"><group delimiter=","><group delimiter=":"><text variable="jurisdiction"/><text variable="number"/></group><text macro="date"/></group></else-if>
-      <else-if type="webpage post-weblog post" match="any"><group delimiter=","><text variable="URL"/><group delimiter="/"><text macro="date"/><date variable="accessed" delimiter="-"><date-part name="year"/><date-part name="month" form="numeric-leading-zeros"/><date-part name="day" form="numeric-leading-zeros"/></date></group></group></else-if>
-      <else><group delimiter=":"><group delimiter=","><text macro="publication"/><text macro="year"/></group><text variable="page"/></group></else>
+      <else-if type="patent"><group delimiter=", "><group delimiter=": "><text variable="jurisdiction"/><text variable="number"/></group><text macro="date"/></group></else-if>
+      <else-if type="webpage post-weblog post" match="any"><group delimiter=", "><text variable="URL"/><group delimiter="/"><text macro="date"/><date variable="accessed" delimiter="-"><date-part name="year"/><date-part name="month" form="numeric-leading-zeros"/><date-part name="day" form="numeric-leading-zeros"/></date></group></group></else-if>
+      <else><group delimiter=": "><group delimiter=", "><text macro="publication"/><text macro="year"/></group><text variable="page"/></group></else>
     </choose>
   </macro>
   <citation collapse="citation-number">
@@ -53,7 +53,7 @@
   </citation>
   <bibliography et-al-min="4" et-al-use-first="3" second-field-align="flush" entry-spacing="0" line-spacing="1">
     <layout>
-      <text variable="citation-number" prefix="[" suffix="]"/>
+      <text variable="citation-number" prefix="［" suffix="］"/>
       <group delimiter=". " suffix="."><text macro="author"/><text macro="title"/><text macro="details"/></group>
     </layout>
   </bibliography>
